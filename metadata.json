@@ -1,0 +1,7 @@
+{
+  "name": "Nusavest - Indonesia Project Marketplace",
+  "description": "An AI-powered portal for Indonesian government project investments (KPBU/PPP), powered by NusaAI Assistant, focusing on national strategic projects (PSN) and Nusantara (IKN).",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
